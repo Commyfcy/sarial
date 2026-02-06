@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<schoolreport>
+    <Term termname="Summer">
+        <student ID="12345" Student="Apichai Tinjong">
+            <stidentenroll>
+                <subject name="Math">
+                    <kind><!--***********-->
+                        <Type name="Quiz" score= "85"></Type>
+                        <Type name="Exam" score="92"></Type>
+                    </kind>
+                </subject>
+                <subject name="Science">
+                    <kind>
+                        <Type name="Quiz" score= "78"></Type>
+                        <Type name="Exam" score="90"></Type>
+                    </kind>
+                </subject>
+
+            </stidentenroll>
+        </student>
+    </Term>
+
+</schoolreport>

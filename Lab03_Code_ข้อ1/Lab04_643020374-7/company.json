@@ -1,0 +1,40 @@
+[
+    {
+        "Company Name ": "Mary",
+        "Num of Emp ": 10000,
+        "CEO name ": "May Jane",
+        "Company Address": [
+            {
+                "No": "124",
+                "strees": "Robinson",
+                "state": "NY",
+                "Post code": "85444",
+                "Map position": [
+                    {
+                        "Latitude": 40.7128,
+                        "Longgitude": -74.006
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Company Name ": "NTC",
+        "Num of Emp ": 2500,
+        "CEO name ": "William Lee",
+        "Company Address": [
+            {
+                "No": "256",
+                "strees": "Landy",
+                "state": "WA",
+                "Post code": "65222",
+                "Map position": [
+                    {
+                        "Latitude": 47.7511,
+                        "Longgitude": -120.7401
+                    }
+                ]
+            }
+        ]
+    }
+]

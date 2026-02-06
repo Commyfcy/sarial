@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movieDatabase>
+  <movie>
+    <title>Inception</title>
+    <genre>Action, Adventure, Sci-Fi</genre>
+    <year>2010</year>
+    <director>Christopher Nolan</director>
+    <cast>
+      <actor>Leonardo DiCaprio</actor>
+      <actor>Joseph Gordon-Levitt</actor>
+      <actor>Ellen Page</actor>
+    </cast>
+    <duration>148</duration>
+  </movie>
+</movieDatabase>
+
+

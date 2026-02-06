@@ -1,0 +1,3 @@
+a.https://jsonplaceholder.typicode.com/photos
+b.https://jsonplaceholder.typicode.com/photos?albumID=2&id=68
+c.https://jsonplaceholder.typicode.com/photos/20

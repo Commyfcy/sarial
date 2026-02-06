@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movieDatabase>
+  <movie>
+    <title>Inception</title>
+    <genre>Action, Adventure, Sci-Fi</genre>
+    <year>2010</year>
+    <director>Christopher Nolan</director>
+    <cast>
+      <actor>Leonardo DiCaprio</actor>
+      <actor>Joseph Gordon-Levitt</actor>
+      <actor>Ellen Page</actor>
+    </cast>
+    <duration>148</duration>
+  </movie>
+  
+  <movie>
+    <title>Pacific Rim</title>
+    <genre>Action, Adventure, Sci-Fi</genre>
+    <year>2013</year>
+    <director>Guilermo del Toro</director>
+    <cast>
+      <actor>Charlie matthew Hunnam</actor>
+      <actor>Kikuchi Rinko</actor>
+      <actor>Idris Elba</actor>
+    </cast>
+    <duration>132</duration>
+  </movie>
+
+  <movie>
+  <title>Jurassic Park III</title>
+  <genre>Action, Adventure, Sci-Fi</genre>
+  <year>2001</year>
+  <director>Joe Johnston</director>
+  <cast>
+    <actor>Sam Neill</actor>
+    <actor>William H. Macy</actor>
+    <actor>Téa Leoni</actor>
+  </cast>
+  <duration>92</duration>
+</movie>
+
+<movie>
+  <title>Avengers: Endgame</title>
+  <genre>Action, Adventure, Drama</genre>
+  <year>2019</year>
+  <director>Anthony Russo, Joe Russo</director>
+  <cast>
+    <actor>Robert Downey Jr.</actor>
+    <actor>Chris Evans</actor>
+    <actor>Scarlett Johansson</actor>
+  </cast>
+  <duration>181</duration>
+</movie>
+
+</movieDatabase>
+
+
